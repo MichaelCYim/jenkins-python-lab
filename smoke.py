@@ -1,2 +1,6 @@
-from app.greeting import greeting
+from app.greeting import greeting, morning_greeting
 print(greeting("Jenkins"))
+
+actual = morning_greeting("Jenkins")
+assert actual == "Good morning, Jenkins!", f"Unexpected greeting:{actual}"
+print(actual)
