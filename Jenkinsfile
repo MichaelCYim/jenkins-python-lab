@@ -6,9 +6,15 @@ tools {
 }
 
     stages {
-        stage('Checkout') {
+        stage('Checkout1') {
             steps {
                 checkout scm
+            }
+        }
+    stage('Checkout2') {
+            steps {
+                git branch: 'main',
+                    url: 'https://github.com/managedkaos/java-calculator.git'
             }
         }
 
